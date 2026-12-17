@@ -20,11 +20,11 @@
 3. _
 4. _
 5. _
-6. Framemeister (SCART)
+6. _
 7. OSSC (Component)
 8. OSSC (SCART)
   
-## Extron DXP 84
+## Extron DXP 84 HDMI
 
 ### Inputs
 
@@ -35,11 +35,17 @@
 5. _
 6. _
 7. OSSC
-8. Framemeister
+8. _
 
 ### Outputs
 
 1. LG C1
-2. ATEM Mini Extreme ISO
+2. _
 3. _
 4. _
+
+## Not yet assigned
+
+- OSSC Pro
+- Two 8" Sony PVMs
+
